@@ -1,0 +1,56 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "doi-tools",
+  "title": "DOI Tools",
+  "description": "Get BibTeX, links, short DOIs and the landing page for a DOI.",
+  "icon": "icon.png",
+  "author": "wrowell",
+  "categories": ["Productivity", "Developer Tools"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "doi-bibtex",
+      "title": "Copy BibTeX for DOI",
+      "description": "Fetch the BibTeX record for a DOI and copy it to the clipboard.",
+      "mode": "no-view",
+      "keywords": ["doibib", "bibtex", "citation"],
+      "arguments": [{ "name": "doi", "placeholder": "DOI", "type": "text", "required": false }]
+    },
+    {
+      "name": "doi-link",
+      "title": "Copy DOI Link",
+      "description": "Copy the https://doi.org link for a DOI to the clipboard.",
+      "mode": "no-view",
+      "keywords": ["doilink", "url"],
+      "arguments": [{ "name": "doi", "placeholder": "DOI", "type": "text", "required": false }]
+    },
+    {
+      "name": "doi-resolve",
+      "title": "Open DOI",
+      "description": "Open the resource a DOI points to in the browser.",
+      "mode": "no-view",
+      "keywords": ["doiresolve", "resolve", "browser"],
+      "arguments": [{ "name": "doi", "placeholder": "DOI", "type": "text", "required": false }]
+    },
+    {
+      "name": "doi-short",
+      "title": "Copy Short DOI",
+      "description": "Look up the short DOI (e.g. 10/z7x) on shortdoi.org and copy it to the clipboard.",
+      "mode": "no-view",
+      "keywords": ["doishort", "shortdoi"],
+      "arguments": [{ "name": "doi", "placeholder": "DOI", "type": "text", "required": false }]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.100.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist -o build",
+    "dev": "ray develop"
+  }
+}
