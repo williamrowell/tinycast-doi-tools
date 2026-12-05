@@ -49,6 +49,15 @@
     "@types/react": "^19.0.0",
     "typescript": "^5.6.0"
   },
+  "overrides": {
+    "@oclif/core": {
+      "minimatch": "^11.0.8"
+    },
+    "esbuild": "^0.28.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
   "scripts": {
     "build": "ray build -e dist -o build",
     "dev": "ray develop"
